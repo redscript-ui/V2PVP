@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://pastefy.app/cAgws98V/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/redscript-ui/v2-PVP/refs/heads/main/rbofficial/lua"))()
